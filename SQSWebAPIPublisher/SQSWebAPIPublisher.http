@@ -1,0 +1,6 @@
+@SQSWebAPIPublisher_HostAddress = http://localhost:5075
+
+GET {{SQSWebAPIPublisher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
